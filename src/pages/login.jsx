@@ -17,7 +17,7 @@ function Login() {
     try {
 
       const response = await axios.post(
-        "http://localhost:8082/auth/login",
+        "https://ecommerce-backend-0hl8.onrender.com",
         {
           email,
           password

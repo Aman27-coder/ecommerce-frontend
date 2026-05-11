@@ -18,7 +18,7 @@ function Dashboard() {
     try {
 
       const response = await axios.get(
-        "http://localhost:8082/products"
+        "https://ecommerce-backend-0hl8.onrender.com/products"
       );
 
       setProducts(response.data);
@@ -37,7 +37,7 @@ function Dashboard() {
     try {
 
       await axios.post(
-        "http://localhost:8082/products",
+        "https://ecommerce-backend-0hl8.onrender.com",
         {
           name,
           price,
@@ -66,7 +66,7 @@ function Dashboard() {
     try {
 
       await axios.delete(
-        `http://localhost:8082/products/${id}`
+        `https://ecommerce-backend-0hl8.onrender.com${id}`
       );
 
       alert("Product Deleted 🗑️");
